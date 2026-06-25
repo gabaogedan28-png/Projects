@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PADANE LOG IN</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #f5f7fb;
+    /* Added only the network node/map background style below */
+    background-image: 
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 1440 900'%3E%3Cpath d='M-100,250 Q150,120 450,350 T1100,200 T1600,500' fill='none' stroke='%23cbd5e1' stroke-width='3' opacity='0.25'/%3E%3Cpath d='M300,-50 Q450,300 250,600 T900,800' fill='none' stroke='%23cbd5e1' stroke-width='2' opacity='0.2'/%3E%3Cpath d='M700,-100 Q950,400 800,900' fill='none' stroke='%23cbd5e1' stroke-width='1.5' opacity='0.15'/%3E%3Cline x1='120' y1='180' x2='280' y2='240' stroke='%2394a3b8' stroke-width='1' opacity='0.3'/%3E%3Cline x1='280' y1='240' x2='220' y2='390' stroke='%2394a3b8' stroke-width='1' opacity='0.3'/%3E%3Cline x1='120' y1='180' x2='220' y2='390' stroke='%2394a3b8' stroke-width='1' opacity='0.3'/%3E%3Cline x1='220' y1='390' x2='70' y2='500' stroke='%2394a3b8' stroke-width='1' opacity='0.3'/%3E%3Ccircle cx='120' cy='180' r='6' fill='%2394a3b8' opacity='0.4'/%3E%3Ccircle cx='280' cy='240' r='8' fill='%2394a3b8' opacity='0.4'/%3E%3Ccircle cx='220' cy='390' r='7' fill='%2394a3b8' opacity='0.4'/%3E%3Ccircle cx='70' cy='500' r='5' fill='%2394a3b8' opacity='0.4'/%3E%3Cline x1='1150' y1='120' x2='1300' y2='280' stroke='%2394a3b8' stroke-width='1' opacity='0.3'/%3E%3Cline x1='1150' y1='120' x2='1050' y2='230' stroke='%2394a3b8' stroke-width='1' opacity='0.3'/%3E%3Cline x1='1050' y1='230' x2='1200' y2='450' stroke='%2394a3b8' stroke-width='1' opacity='0.3'/%3E%3Ccircle cx='1150' cy='120' r='7' fill='%2394a3b8' opacity='0.4'/%3E%3Ccircle cx='1300' cy='280' r='9' fill='%2394a3b8' opacity='0.4'/%3E%3Ccircle cx='1050' cy='230' r='6' fill='%2394a3b8' opacity='0.4'/%3E%3Ccircle cx='1200' cy='450' r='8' fill='%2394a3b8' opacity='0.4'/%3E%3C/svg%3E"), 
+        linear-gradient(135deg, #eef2fa 0%, #e0e8f5 100%);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 450px;
+    background: white;
+    border: 1px solid #dadce0;
+    border-radius: 28px;
+    padding: 50px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo h1 {
+    color: #1a73e8;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.logo p {
+    color: #5f6368;
+    font-size: 15px;
+}
+
+h2 {
+    text-align: center;
+    color: #202124;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.subtitle {
+    text-align: center;
+    color: #5f6368;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+.group {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #dadce0;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: .3s;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #1a73e8;
+}
+
+button {
+    width: 100%;
+    background: #1a73e8;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #1765cc;
+}
+
+.bottom {
+    margin-top: 25px;
+    text-align: center;
+    color: #5f6368;
+}
+
+.bottom a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-weight: 500;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">
+        <h1>PADANE</h1>
+        <p>Personalized Assistive Device and Navigational Equipment</p>
+    </div>
+
+    <h2>Log in</h2>
+
+    <div class="subtitle">
+        Use your PADANE Account
+    </div>
+
+    <div class="group">
+        <input type="text" id="username" placeholder="Username">
+    </div>
+
+    <div class="group">
+        <input type="password" id="password" placeholder="Password">
+    </div>
+
+    <button onclick="login()">Log In</button>
+
+    <div class="bottom">
+        Don't have an account?
+        <a href="register.html">Create account</a>
+    </div>
+</div>
+
+<script>
+async function login() {
+    const usernameInput = document.getElementById("username").value;
+    const passwordInput = document.getElementById("password").value;
+
+    if (!usernameInput || !passwordInput) {
+        alert("Please enter both username and password.");
+        return;
+    }
+
+    try {
+        const response = await fetch("/api/login", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ 
+                username: usernameInput, 
+                password: passwordInput 
+            })
+        });
+
+        const data = await response.json();
+
+        if (response.ok) {
+            // Save the session state securely in sessionStorage
+            sessionStorage.setItem("loggedIn", "true");
+            sessionStorage.setItem("username", data.name); // 👈 Captures the dynamic full name returned from your backend
+            sessionStorage.setItem("userLoginName", usernameInput); // Saves the system login username identifier
+            sessionStorage.setItem("emergencyContact", data.emergency_contact);
+            
+            // Redirect to the dashboard
+            window.location.href = "index.html";
+        } else {
+            alert(data.error || "Incorrect username or password.");
+        }
+    } catch (err) {
+        console.error(err);
+        alert("Cannot connect to server. Ensure your Python backend is running.");
+    }
+}
+</script>
+
+</body>
+</html>
